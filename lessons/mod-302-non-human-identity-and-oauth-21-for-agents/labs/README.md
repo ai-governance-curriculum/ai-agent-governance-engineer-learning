@@ -1,5 +1,7 @@
-# Labs for mod-302-non-human-identity-and-oauth-21-for-agents (Non-Human Identity and OAuth 2.1 for Agents)
+# Labs for mod-302 (Non-Human Identity and OAuth 2.1 for Agents)
 
-Planned labs:
+Guided, step-by-step hands-on sessions that turn the chapter material into working artifacts you can commit into a repo. Each lab is standard-library-only Python — no `pip install` required. They complement (not duplicate) the design-focused exercises: the exercises author policies, memos, and schemas; the labs mechanically build and break the primitives those policies reference.
 
-- `lab-01` — lab-01
+- [`lab-01-rfc-9068-agent-jwt-validation.md`](lab-01-rfc-9068-agent-jwt-validation.md) — mint an RFC 9068 + agent-fingerprint JWT, implement the chapter-5 12-step resource-server validation checklist, and fire a regression battery (wrong `typ`, wrong `aud`, expired token, duplicate `jti`, missing DPoP proof, assurance below floor) that proves each step rejects correctly. 60–90 min.
+- [`lab-02-token-exchange-chain-walker.md`](lab-02-token-exchange-chain-walker.md) — simulate the RFC 8693 token-exchange engine for a two-hop delegation chain (Alice → Router → Sales → Catalog), reconstruct the delegation bottom-up from the `act` chain, and watch the engine deny the three chapter-3 anti-patterns (scope broadening, audience reuse, `may_act` violation). 45–60 min.
+- [`lab-03-owasp-nhi-top-10-attestation-validator.md`](lab-03-owasp-nhi-top-10-attestation-validator.md) — build the per-agent NHI Top 10 attestation (chapter 9) as a machine-checkable YAML artifact plus a release-gate validator that catches missing items, stale `last_run` timestamps, inconsistent `overall` status, and un-noted T3 waivers. 45–60 min.

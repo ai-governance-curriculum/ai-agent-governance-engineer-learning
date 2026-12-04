@@ -1,5 +1,7 @@
 # Labs for mod-303-authorization-and-policy-as-code-for-agents (Authorization and Policy-as-Code for Agents)
 
-Planned labs:
+Guided, step-by-step hands-on sessions. These labs are *practice*, not graded deliverables — they build the reflexes that make the module exercises tractable. They do not duplicate the module's exercises.
 
-- `lab-01` — lab-01
+- [`lab-01-pdp-input-and-opa-eval-round-trip.md`](lab-01-pdp-input-and-opa-eval-round-trip.md) — 60–75 min. Hand-assemble a canonical chapter-2 PDP input, author a minimal chapter-3-shaped Rego policy (default-deny, conjunctive allow across invariants, explicit-deny with obligation), and drive it with `opa eval` end to end. Chapter 03 is the primary source. Primes exercise-02.
+- [`lab-02-rfc-9470-step-up-handshake-walkthrough.md`](lab-02-rfc-9470-step-up-handshake-walkthrough.md) — 75–90 min. Walk the chapter-7 six-step step-up handshake by hand: PDP emits a `step_up_required` obligation, construct the RFC 9470 `WWW-Authenticate` challenge and the `authorize?acr_values=...&max_age=0` re-request, simulate the elevated token, observe the retry allow. Observe incident-mode tightening on the same bundle. Chapter 07 is the primary source.
+- [`lab-03-policy-replay-flip-categoriser.md`](lab-03-policy-replay-flip-categoriser.md) — 75–90 min. Build the chapter-9 replay harness from first principles — a standard-library Python script that evaluates current and candidate bundles against a JSONL corpus, categorises every entry (`unchanged_allow`, `flipped_allow_to_deny`, `flipped_deny_to_allow`, `obligations_changed`, `unexplained_changes`), cross-references an intentional-changes manifest, and enforces the chapter-9 shipping criterion at exit time. Primes exercise-06's integration-test corpus and the chapter-9 CI pipeline.

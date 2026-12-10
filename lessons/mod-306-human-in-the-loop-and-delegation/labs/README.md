@@ -1,5 +1,7 @@
 # Labs for mod-306-human-in-the-loop-and-delegation (Human-in-the-Loop, Consent, and Delegation)
 
-Planned labs:
+These labs are guided, hands-on sessions that build the *runtime* side of the module's primitives — the verifier, the enforcer, the trigger evaluator — using only the Python standard library. The design-oriented artefacts (schemas, policy packs, surface mocks, tabletop walkthroughs) are produced in the module's `exercises/`; the labs are complementary and must be run after the matching chapter.
 
-- `lab-01` — lab-01
+- [Lab 01 — Consent-receipt verifier with action-hash binding and Article 22 enforcement](lab-01-consent-receipt-verifier.md) (60–90 min). Build the stdlib verifier a resource server invokes before honouring a consent-covered action. Exercises six chapter-2 invariants — signature integrity, per-action vs. delegation shape, action-hash binding (anti-replay), `act.sub` pin, expiry + revocation, GDPR Article 22 opt-out propagation at tool-call time.
+- [Lab 02 — Dual-control approval-gate enforcer with automation-bias controls](lab-02-dual-control-approval-gate.md) (75–90 min). Build the stdlib enforcer the fleet's shared platform library ships, which every framework-side gate node delegates to. Exercises the chapter-4 invariants — distinct approvers, cross-modal separation, self-approval deny, minimum-read cooldown, timeout elapse — and emits the signed approval receipt lab-01's verifier downstream consumes.
+- [Lab 03 — Deadman trigger evaluator with fail-closed watchdog](lab-03-deadman-trigger-evaluator.md) (75–90 min). Build the stdlib event-stream processor that applies four chapter-5 triggers (unexpected tool usage, scope drift, policy-deny spike, cost spike) and enforces the fail-closed watchdog on heartbeat gaps. Four scenarios cover true positives, pipeline-down default suspension, and the architectural limit of the deadman (what it can and cannot observe).

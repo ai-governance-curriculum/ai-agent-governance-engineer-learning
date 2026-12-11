@@ -1,5 +1,7 @@
 # Labs for mod-307-agent-risk-classification-and-deployment-tiering (Agent Risk Classification and Deployment Tiering)
 
-Planned labs:
+Guided, step-by-step muscle-memory sessions. Labs are companions to the chapters — they do not duplicate the exercises, which design full artefacts from scratch. The canonical running example throughout is `billing-assist-01`.
 
-- `lab-01` — lab-01
+- [lab-01 — Four-axis scoring and the max-rule on the wire](lab-01-four-axis-scoring-and-the-max-rule.md) — hand-walk the chapter-2 four-axis rubric on `billing-assist-01`, implement the max-rule aggregator plus chapter-4 capability-floor composition in pure Python, and run six surgical mutations that each exercise a different re-classification trigger.
+- [lab-02 — Tier defaults on the policy layer](lab-02-tier-defaults-on-the-policy-layer.md) — encode the chapter-5 seven-field tier profile and the chapter-6 three SAIF pillars as a Python policy checker; walk one `(agent, action, event)` triple per tier; exercise the fail-closed "missing tier → tier 1" posture; demonstrate the chapter-5 "HITL contract may tighten but not loosen" reconciliation.
+- [lab-03 — Tier-change gate dry-run](lab-03-tier-change-gate-dry-run.md) — walk the chapter-7 gate end-to-end on `billing-assist-01`'s tier-3 → tier-2 fence-change scenario: compute direction, resolve the approver quorum from the chapter-7 table, emit the three downstream artefacts (audit event, tripwire check, risk-register handoff), rehearse the three reversibility paths (rollback, correction, suspension), and catch the silent-re-classification anti-pattern at the policy layer.

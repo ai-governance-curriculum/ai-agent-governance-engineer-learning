@@ -1,5 +1,6 @@
 # Labs for mod-308-audit-attribution-and-action-receipts (Audit, Attribution, and Agent Action Receipts)
 
-Planned labs:
+Guided, step-by-step muscle-memory sessions. Labs are companions to the chapters — they do not duplicate the exercises, which produce full artefacts from scratch. The canonical running example is `billing-assist-01` (the €250 refund from chapter 2).
 
-- `lab-01` — lab-01
+- [lab-01 — Attribution tracing: one receipt, four auditor questions](lab-01-attribution-tracing-on-one-receipt.md) — hand-walk the chapter-2 sample receipt, author four `jq` extractors (one per recurring auditor question from chapter 6), and enumerate every back-reference on the receipt and its chapter-4 bundle artefact. Build the reflex "one receipt, one artefact, every attribution question."
+- [lab-02 — Hash-chain integrity: what the chain catches, what only the witness catches](lab-02-hash-chain-and-the-witness.md) — build a minimal append-only chain in pure Python, seed ten records with a signed witness over the head, then run the four chapter-3 tamper classes (field edit, deletion, reorder, full-history rewrite) and record which check (chain / witness / both) catches each. Build the reflex "the chain is strong but closed; the witness breaks the closure."

@@ -1,3 +1,5 @@
-# Agent-Specific Incident Response quizzes
+# Quizzes for mod-309-agent-incident-response (Agent-Specific Incident Response)
 
-Authored under the autonomous fill-in loop.
+Knowledge checks that target understanding — the kind of misreading or shortcut that produces an unauditable triage, a half-contained agent, a narrative RCA, a late Article 73 filing, or a runbook-only CAP closure. Pick the best single answer per question; the answer key at the bottom of each quiz cites the chapter the answer comes from.
+
+- [quiz-01 — Agent-Specific Incident Response](quiz-01-agent-incident-response.md) — 12 questions covering all eight chapters: the SecOps/DFIR boundary and the dedicated agent-incident plane (ch 1); the seven-class taxonomy (ch 2); SSF/CAEP revocation order and the sub-1-second SLO (ch 3); the containment DAG, the half-contained-agent failure mode, and reconciliation-as-observation (ch 4); diffs-not-stories and RCA reclassification (ch 5); one-post-mortem-three-readers and `blocks_recovery` binding (ch 6); Article 73 awareness and the provisional initial filing (ch 7); fixtures over runbooks as the only durable fix (ch 8).

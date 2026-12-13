@@ -1,5 +1,6 @@
 # Labs for mod-309-agent-incident-response (Agent-Specific Incident Response)
 
-Planned labs:
+Guided, step-by-step muscle-memory sessions. Labs are companions to the chapters — they do not duplicate the exercises, which produce full artefacts from scratch. The canonical running example is the `billing-assist-01` refund incident (`inc-2026-12-01-003`) from [chapter 2](../02-agent-incident-triage-and-routing.md) onward.
 
-- `lab-01` — lab-01
+- [lab-01 — Containment DAG walk: nodes, dependencies, and the half-contained agent](lab-01-containment-dag-walk.md) — encode the chapter-4 canonical DAG as a YAML dependency graph; hand-walk the refund-incident containment timeline into a chapter-4-shaped containment receipt (`fully-contained` with mandatory reconciliation); build the seven-row per-class DAG profile matrix; then replay the chapter-4 half-contained-agent failure sequence step-by-step so a `jq` query produces the non-zero session / worker counts that make the `partial` state observable rather than reported-complete. Build the reflex "node success is intent; reconciliation is observation."
+- [lab-02 — Reader-annotated post-mortem: projecting one document to three readers](lab-02-reader-annotated-projection.md) — annotate the chapter-6 post-mortem skeleton with `for=` and `confidentiality=` labels for the refund incident; author a deterministic Python filter that selects sections by reader and applies chapter-7 redactions; produce three distinct projections of the one source (council, engineering, regulator-with-redactions) and compose the chapter-7 Article 73 initial-filing YAML by hand from the specific sections it reads from. Build the reflex "one document, three readers, deterministic projection — never three documents."

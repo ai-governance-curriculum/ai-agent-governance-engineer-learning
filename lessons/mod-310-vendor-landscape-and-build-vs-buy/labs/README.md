@@ -1,5 +1,9 @@
 # Labs for mod-310-vendor-landscape-and-build-vs-buy (Vendor Landscape and Build-vs-Buy for the Agent-Governance Control Plane)
 
-Planned labs:
+Guided, step-by-step hands-on drills. Each lab builds a narrow mechanical reflex before the broader authoring work in the module's [exercises](../exercises/) — labs do not duplicate exercise deliverables; they make the discipline each exercise relies on muscle memory.
 
-- `lab-01` — lab-01
+- [`lab-01` — Evidence-tier cap walk](lab-01-evidence-tier-cap-walk.md) — hand-walk the [chapter 1](../01-scope-and-the-procurement-legal-boundary.md) evidence-tier discipline on a canned vendor-claim ledger; apply the hard cap mechanically; produce a per-cell roll-up and a "what the cap protected us from" note. Builds the reflex that pauses at every claim and asks "what is this claim's evidence tier, and what is the ceiling score it may earn?" before [exercise-01](../exercises/exercise-01-identity-vendor-positioning-rubric.md). 45–60 minutes.
+- [`lab-02` — Decision-tree walk](lab-02-decision-tree-walk.md) — walk the [chapter 6](../06-build-vs-buy-matrix-authoring.md) five-step decision tree against a canned single-surface dataset (identity); observe where the tree terminates at BUY, HYBRID, or BUILD and how axis-4 (TCO) sensitivity drives the outcome. Produces a signed single-row matrix artefact — the shape [exercise-04](../exercises/exercise-04-build-vs-buy-matrix-authoring-per-control-plane-surface.md) repeats across seven surfaces. 45–60 minutes.
+- [`lab-03` — Attestation per-section threshold](lab-03-attestation-per-section-threshold.md) — compute both the aggregate score and the per-section pass/fail on a canned six-section attestation record; observe mechanically that a strong section does not rescue a weak one; flip the `attestation_tier` field and watch the same scores produce different pass/fail outcomes per [chapter 7](../07-vendor-attestation-templates-m-25-22.md). Precedes [exercise-05](../exercises/exercise-05-vendor-attestation-template-drill.md). 30–45 minutes.
+
+The three labs compose into a pipeline — cap first (lab-01), attest second (lab-03), decide third (lab-02). Each lab's "Final checkpoint" section names the exact exercise it feeds into and the substitution table for synthetic-vs-real inputs.

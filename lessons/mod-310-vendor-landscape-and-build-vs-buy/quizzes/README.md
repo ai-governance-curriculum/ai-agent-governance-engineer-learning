@@ -1,3 +1,3 @@
-# Vendor Landscape and Build-vs-Buy for the Agent-Governance Control Plane quizzes
+# Quizzes for mod-310-vendor-landscape-and-build-vs-buy (Vendor Landscape and Build-vs-Buy for the Agent-Governance Control Plane)
 
-Authored under the autonomous fill-in loop.
+- [quiz-01 — Vendor Landscape and Build-vs-Buy for the Agent-Governance Control Plane](quiz-01-vendor-landscape-and-build-vs-buy.md) — 11 multiple-choice questions covering all seven chapters (scope and the procurement / legal boundary, identity-side landscape, policy-plane landscape, AI-governance platform honesty check, tool-registry / agent-gateway landscape, build-vs-buy matrix authoring, OMB M-25-22-aligned attestation templates). Answer key with chapter citations at the bottom.

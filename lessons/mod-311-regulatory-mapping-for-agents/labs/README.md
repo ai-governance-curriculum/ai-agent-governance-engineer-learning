@@ -1,5 +1,8 @@
 # Labs for mod-311-regulatory-mapping-for-agents (Regulatory Mapping for Agents)
 
-Planned labs:
+Guided, hands-on reflex-builders for the crosswalk authoring discipline. The labs sit *beside* the module's exercises — they build the mechanical reflexes (schema validation, coverage-state triage) the exercises then exercise at full scale against the Billing Assist fleet.
 
-- `lab-01` — lab-01
+- [Lab 01 — Crosswalk row-schema validator: the sixteen-field CI gate](lab-01-row-schema-validator.md) — build the chapter-9 CI gate as data: a JSON Schema encoding the sixteen required row fields plus a Python validator enforcing the coupling rules the schema alone cannot express (no `covered` without `evidence_streams`; no `partial`/`gap` without `gap_remediation`; stale `source_version_date`; `evidence-provided-pending-legal-review` older than 180 days; missing artefact-pointer `commit`). Walk a canned six-row ledger with deliberately planted defects and confirm the gate catches each.
+- [Lab 02 — Coverage-state triage: four states, four decision rules](lab-02-coverage-state-triage.md) — hand-walk the chapter-1 coverage-state vocabulary on eight canned control-plane descriptions. For each, decide which of `covered | partial | gap | evidence-provided-pending-legal-review` applies, apply the chapter-9 state-driven required-field triggers, and emit a minimal row stub ready for enrichment. Composes with lab-01 to prove triaged stubs clear the gate's state-coupling rules.
+
+Both labs are mechanical and scoped to synthetic inputs. They do not duplicate the exercises — the exercises author full row sets against a real fleet; the labs build the reflexes that keep those rows passing the chapter-9 gate.

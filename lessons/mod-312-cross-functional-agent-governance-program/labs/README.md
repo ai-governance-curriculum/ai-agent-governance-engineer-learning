@@ -1,5 +1,8 @@
 # Labs for mod-312-cross-functional-agent-governance-program (Cross-Functional Agent Governance Program)
 
-Planned labs:
+Guided, hands-on reflex-builders for the programme-operation discipline. The labs sit *beside* the module's exercises — they build the mechanical reflexes (cadence CI-gate validation, decision-class triage) the exercises then exercise at full scale against the Billing Assist fleet.
 
-- `lab-01` — lab-01
+- [Lab 01 — Cadence CI gate: turning cadence silence into a build failure](lab-01-cadence-ci-gate-validator.md) — build the chapter-2 CI gate as data: a JSON Schema encoding the uniform cadence specification plus a Python validator enforcing the coupling rules the schema alone cannot express (overdue cadence; missing or unsigned output artefact; drift flagged without a ticket; grace window equal to frequency). Walk a canned seven-entry cadence ledger with deliberately planted silent-drift defects and confirm the gate catches each.
+- [Lab 02 — Decision-class and signature-set triage: six classes, three signatures](lab-02-decision-class-and-signature-triage.md) — hand-walk the chapter-3 council-item taxonomy on eight canned item descriptions. For each, decide which of the six decision classes applies (or route as not-council-worthy / needs-reclassification), apply the three-signature discipline (chair; engineer countersignature; legal countersignature when regulatory posture is touched), and emit a one-pager stub with the signature slots pre-filled. Composes with lab-01: the council-briefing cadence output lab-01 inspects is the set of signed decision-log entries lab-02 drills.
+
+Both labs are mechanical and scoped to synthetic inputs. They do not duplicate the exercises — the exercises author full programme records, council-cycle bundles, cards, handoff contracts, and certifications-portfolio plans against a real fleet; the labs build the reflexes that keep those artefacts passing the chapter-2 and chapter-3 gates.
